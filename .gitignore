@@ -1,0 +1,6 @@
+.env.local
+__pycache__    
+venv/
+.DS_Store
+livekit.toml
+credentials.json

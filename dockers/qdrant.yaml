@@ -1,0 +1,12 @@
+services:
+  qdrant:
+    image: qdrant/qdrant:latest
+    container_name: qdrant_instance
+    restart: unless-stopped
+    ports:
+      - "0.0.0.0:6333:6333" # Access restricted to localhost
+      - "0.0.0.0:6334:6334" # Access restricted to localhost
+    environment:
+      - QDRANT__SERVICE__API_KEY=<use-any-key-to-protect-qdrant>
+    volumes:
+      - /opt/qdrant/data:/qdrant/storage
